@@ -1,0 +1,19 @@
+{
+  "seed": 7,
+  "reconcile_seconds": 3.9,
+  "control_totals": {
+    "ledger_items": 120473,
+    "ledger_accounted": 120473,
+    "statement_items": 119861,
+    "statement_accounted": 119861,
+    "net_difference_pence": -430655,
+    "explained_by_breaks_pence": -430655
+  },
+  "true_matching_pairs": 118303,
+  "pairs_proposed": 118298,
+  "pairs_correct": 118297,
+  "pair_precision_pct": 99.999,
+  "pair_recall_pct": 99.995,
+  "auto_matched_pct_of_ledger": 96.49,
+  "auto_match_precision_pct": 100.0
+}

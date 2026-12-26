@@ -1,0 +1,8 @@
+scenario,true_pairs,found,recall_pct
+amount_break,718,718,100.0
+clean,100325,100325,100.0
+duplicate_ledger,473,473,100.0
+no_ref,829,823,99.28
+ref_format,6011,6011,100.0
+ref_truncated,1228,1228,100.0
+timing,9437,9437,100.0
